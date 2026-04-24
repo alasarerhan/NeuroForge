@@ -1,0 +1,48 @@
+/* Neon breathing glow on the timer ring */
+@keyframes breatheGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px #9D00FF) drop-shadow(0 0 20px rgba(157,0,255,0.5));
+    opacity: 1;
+  }
+  50% {
+    filter: drop-shadow(0 0 22px #9D00FF) drop-shadow(0 0 44px rgba(157,0,255,0.8)) drop-shadow(0 0 70px rgba(157,0,255,0.35));
+    opacity: 0.9;
+  }
+}
+
+/* Slow outer ring spin */
+@keyframes spinSlow {
+  from { transform: rotate(-90deg); }
+  to   { transform: rotate(270deg); }
+}
+
+/* Ambient bg pulse */
+@keyframes ambientPulse {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50%       { opacity: 1;   transform: scale(1.06); }
+}
+
+/* Sidebar item hover indicator */
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(157,0,255,0.4); }
+  50%       { box-shadow: 0 0 18px rgba(157,0,255,0.7); }
+}
+
+/* Button active press */
+@keyframes pressPulse {
+  0%   { box-shadow: 0 0 20px rgba(157,0,255,0.5); }
+  50%  { box-shadow: 0 0 36px rgba(157,0,255,0.8); }
+  100% { box-shadow: 0 0 20px rgba(157,0,255,0.5); }
+}
+
+.timer-arc {
+  animation: breatheGlow 3.5s ease-in-out infinite;
+}
+
+.spin-outer {
+  animation: spinSlow 28s linear infinite;
+}
+
+.ambient-pulse {
+  animation: ambientPulse 4s ease-in-out infinite;
+}
