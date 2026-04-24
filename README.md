@@ -186,4 +186,4 @@ The Windows installer is unsigned unless signed externally. For public distribut
 
 ## License
 
-No license has been selected yet. Add a `LICENSE` file before making the repository public if external use or contribution is intended.
+MIT License. See [`LICENSE`](./LICENSE).
